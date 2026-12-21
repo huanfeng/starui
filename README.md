@@ -18,10 +18,10 @@ Star 系列应用共用的界面组件、应用外壳与样式令牌。技术栈
 
 ## 在应用中使用
 
-1. 依赖（按 tag 固定版本，私有仓库需本机 git 已能访问 GitHub）：
+1. 依赖（按 tag 固定版本；安装时需要 git）：
 
    ```json
-   "dependencies": { "@star/ui": "github:huanfeng/starui#v0.1.0" }
+   "dependencies": { "@star/ui": "github:huanfeng/starui#v0.1.1" }
    ```
 
    同时安装 `package.json` 中 `peerDependencies` 列出的库。本地同时修改 starui 时，可临时用 `pnpm link ../starui`。
