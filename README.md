@@ -81,3 +81,7 @@ scripts/install-hooks.sh   # 安装 pre-commit / pre-push 钩子（个人信息�
 - 悬停提示用 `Tooltip`、`Button` 的 `tooltip` 属性或 `TruncateText`，不用原生 `title`；图标按钮需要 `aria-label`。
 - 有未保存修改的 `Dialog`：点外部或按 Esc 不直接关闭，点「X」/「取消」先确认是否放弃修改。
 - 界面文案用中文；布局需在手机宽度（360/390/430）下无横向溢出。
+
+## 许可证
+
+[MIT](LICENSE)
